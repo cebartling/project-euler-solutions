@@ -1,0 +1,15 @@
+[package]
+name = "euler-001"
+version = "0.1.0"
+edition = "2021"
+authors = ["Project Euler Solutions"]
+description = "Solution to Project Euler Problem 1: Multiples of 3 or 5"
+homepage = "https://projecteuler.net/problem=1"
+
+[[bin]]
+name = "euler-001"
+path = "src/main.rs"
+
+[lib]
+name = "euler_001"
+path = "src/lib.rs"
